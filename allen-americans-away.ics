@@ -3,15 +3,6 @@ VERSION:2.0
 PRODID:-//Allen Americans//allenamericans.com//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:https://allenamericans.com/games/2026/11/29/rapid-city-rush
-SUMMARY:Allen Americans @ Rapid City Rush
-DTSTART;TZID=America/Denver:20261129T160500
-DTEND;TZID=America/Denver:20261129T190500
-DESCRIPTION:Allen Americans at Rapid City Rush
-LOCATION:The Monument\, Rapid City\, South Dakota
-URL;VALUE=URI:https://allenamericans.com/games/2026/11/29/rapid-city-rush
-END:VEVENT
-BEGIN:VEVENT
 UID:https://allenamericans.com/games/2026/12/10/wichita-thunder
 SUMMARY:Allen Americans @ Wichita Thunder
 DTSTART;TZID=America/Chicago:20261210T190500
